@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+ENV.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+.secrets
+
+# Testing and coverage
+.cache
+.pytest_cache/
+
+# IDEs and editors
+.idea/
+
